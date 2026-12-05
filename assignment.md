@@ -1,0 +1,1 @@
+Plan a five-day trip to Puerto Rico for one adult departing Los Angeles, with a $1,200 total budget including flights, accommodation, food, transport, activities and contingency. Include daily schedules, itemized arithmetic, safety and weather alternatives. Label all unverified prices as estimates; do not invent bookings or citations.

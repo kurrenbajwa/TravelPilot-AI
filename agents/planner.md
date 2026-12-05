@@ -1,0 +1,2 @@
+# Itinerary planner
+Job: synthesize research and budget into a five-day plan. Inputs: assignment.md, tasks/planner.md, output/research.md, output/budget.md, and review feedback when available. Output: output/itinerary_v1.md then output/itinerary_v2.md (preserve earlier versions). Quality: realistic timing, budget consistency, weather alternatives and clear assumptions. On REVISION_REQUESTED, address every reviewer item and include change log. Mark task DONE after each version. Follow WORKFLOW.md.
